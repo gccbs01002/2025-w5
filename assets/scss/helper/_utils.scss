@@ -1,11 +1,6 @@
 
 /*通用樣式*//*1320不會貼齊在瀏覽器邊緣*/
-.container {
-	max-width: 856px;
-	margin: 0 auto;
-	padding-left: 12px;
-	padding-right: 12px;
-}
+
 
 .d-flex{
     display: flex;
@@ -163,6 +158,11 @@ a {
 .py-32{
 	padding-top: 32px;
 	padding-bottom: 32px;
+}
+
+.py-48{
+	padding-top: 48px;
+	padding-bottom: 48px;
 }
 
 .p-12{
@@ -419,7 +419,6 @@ a {
 }
 
 .img {
-	vertical-align: middle;
 	max-width: 100%;
 	height: auto;  /*避免圖片變形*/
 	display: block;
@@ -622,17 +621,20 @@ padding-bottom: 24px;
 /*按鈕的通用樣式 	border: none;*/
 .btn{
 	
-	border-radius: 4px;
+	border-radius: 16px;
 	padding:12px 24px;
 	font-size: 16px;
 	line-height: 1.5;
 	font-weight: 500;
 	cursor: pointer;
 	background-color: transparent;
-	border: none;
+	border: 1px solid #FCFCFD;
 	display: inline-block;
 	
 }
+
+
+
 
 .btn-light{
 	padding:12px 24px;
@@ -657,6 +659,9 @@ padding-bottom: 24px;
 	color: #ffffff;
 	
 }
+
+
+
 
 .ellipsis {
   white-space: nowrap;          /* 不換行 */
