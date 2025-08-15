@@ -1,0 +1,22 @@
+/*引入字體(外部資源放在最上)*/
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+
+/* 這裡放你的自訂變數（若有） */
+// $primary: #0d6efd;
+
+@import "bootstrap/scss/bootstrap";
+
+/* 再來才是你的 base、layout、pages 等 */
+@import "./helper/variables";
+
+@import "./base/base";
+
+
+@import "./layout/header";
+@import "./layout/footer";
+
+
+@import "./pages/index";
+@import "./pages/user";
